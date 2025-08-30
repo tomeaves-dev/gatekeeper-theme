@@ -1,0 +1,38 @@
+{
+  "name": "gatekeeper-theme",
+  "displayName": "Gatekeeper Theme",
+  "description": "A dark theme with vibrant accent colors and deep backgrounds for reduced eye strain",
+  "version": "0.1.0",
+  "publisher": "tomeaves-dev",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "gatekeeper",
+    "high contrast",
+    "vibrant"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gatekeeper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gatekeeper-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomeaves-dev/gatekeeper-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tomeaves-dev/gatekeeper-theme/issues"
+  },
+  "homepage": "https://github.com/tomeaves-dev/gatekeeper-theme#readme"
+}
